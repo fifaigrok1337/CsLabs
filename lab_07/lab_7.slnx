@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="lab_7/lab_7.csproj" DefaultStartup="true" />
+  <Project Path="lab_7.Tests/lab_7.Tests.csproj" />
+</Solution>
